@@ -1,4 +1,4 @@
-![image](docs/static/images/cover.jpg)
+![image](docs/static/images/cover.webp)
 
 <p align="center">
     <img width="110px" height="21px" src="https://img.shields.io/badge/Ubuntu-20.04-orange?logo=Ubuntu&Ubuntu-20.04" alt="ubuntu" />
@@ -14,7 +14,7 @@
 
 DEXTER-LLM *(Dynamic and Explainable Coordination of Multi-Robot Systems in Unknown Environments via Large Language Models)* is a novel framework for dynamic long-term task planning in heterogeneous multi-robot systems, designed to operate in unknown environments. By integrating Large Language Models (LLMs) for real-time reasoning and model-based optimization for task scheduling, DEXTER-LLM achieves adaptive task decomposition, optimal assignment, and robust execution.
 
-![image](docs/static/images/the-first-figure.jpg)
+![image](docs/static/images/the-first-figure.webp)
 
 👉 [Project Homepage](https://tcxm.github.io/DEXTER-LLM/)
 
